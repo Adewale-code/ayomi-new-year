@@ -160,11 +160,11 @@ body {
 
 .book {
 
-    width: min(480px, 91vw);
+    width: min(500px, 93vw);
 
-    height: clamp(390px, 68vh, 630px);
+    height: clamp(520px, 82vh, 780px);
 
-    min-height: 390px;
+    min-height: 520px;
 
     position: relative;
 
@@ -204,7 +204,13 @@ body {
 
     border-radius: 8px 16px 16px 8px;
 
-    overflow: hidden;
+    overflow-y: auto;
+
+    overflow-x: hidden;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #c9a66b transparent;
 
     backface-visibility: hidden;
 
@@ -928,13 +934,13 @@ footer {
 
     .book {
 
-        width: 92vw;
+    width: 93vw;
 
-        height: min(590px, calc(100svh - 245px));
+    height: min(720px, calc(100svh - 190px));
 
-        min-height: 380px;
+    min-height: 480px;
 
-    }
+}
 
     .paper-page {
 
@@ -1016,13 +1022,6 @@ footer {
 
 @media (max-height: 700px) and (max-width: 600px) {
 
-    .book {
-
-        height: 390px;
-
-        min-height: 390px;
-
-    }
 
     .intro-text {
 
